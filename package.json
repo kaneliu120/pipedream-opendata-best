@@ -1,0 +1,12 @@
+{
+  "name": "pipedream-opendata-best",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/run.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

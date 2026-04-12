@@ -1,0 +1,13 @@
+{
+  "name": "@pipedream/opendata_best",
+  "version": "0.0.1",
+  "description": "Pipedream components for opendata.best - Government & Business Data API",
+  "main": "opendata_best.app.mjs",
+  "keywords": ["pipedream", "opendata"],
+  "homepage": "https://opendata.best",
+  "author": "opendata.best",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}
