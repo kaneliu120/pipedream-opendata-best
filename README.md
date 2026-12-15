@@ -1,5 +1,7 @@
 # Pipedream × opendata.best
 
+> **Older product.** This repository belongs to the older opendata.best government and business records API (sanctions lists, procurement, drug recalls and similar, called with an `X-API-Key`). It is a different product from OpenData Shop's public web data API. For live public web data (e-commerce, travel, jobs, real estate, local businesses and more), use the [OpenData Shop REST API](https://shop.opendata.best/docs/api) or its MCP server at `https://ai.opendata.best/mcp` ([llms.txt](https://ai.opendata.best/llms.txt)).
+
 Pipedream components for the [opendata.best](https://opendata.best) Government & Business Data API.
 
 ## Overview
